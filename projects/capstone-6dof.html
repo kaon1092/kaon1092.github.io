@@ -43,6 +43,7 @@
   .paper { border-left:4px solid var(--accent); }
   .paper .en { font-size:.86rem; color:var(--ink-soft); font-style:italic; margin-top:4px; }
   .paper .authors { font-size:.86rem; margin-top:8px; }
+  .award-pdf { display:block; width:100%; height:clamp(420px, 75vh, 760px); margin-top:14px; border:1px solid var(--line); border-radius:10px; }
   footer { text-align:center; color:var(--ink-soft); font-size:.8rem; padding:36px 0 44px; }
   .g2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .g3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; }
@@ -219,19 +220,23 @@
 <section>
   <div class="wrap">
     <h2>포스터 발표 — 디오라마 제작</h2>
-    <p style="margin-bottom:16px">경진대회 포스터 발표에서는 시뮬레이션 대상인 MIM-23B 미사일을 <b>3D 프린팅 → 도색 → 디오라마</b>로 직접 제작해 전시했습니다.</p>
-    <div class="g3">
+    <p style="margin-bottom:16px">경진대회 포스터 발표를 위해 콘티를 구상하고, 3D 프린팅과 도색을 거쳐 완성한 디오라마를 전시했습니다.</p>
+    <div class="g2">
+      <figure style="margin:0">
+        <img src="../assets/pj/capstone-diorama-storyboard.png" alt="디오라마 배치 콘티" loading="lazy">
+        <figcaption>1. 디오라마 콘티</figcaption>
+      </figure>
       <figure style="margin:0">
         <img src="../assets/pj/capstone-print.jpg" alt="3D 프린팅 출력물" loading="lazy">
-        <figcaption>MIM-23B 기체 3D 프린팅</figcaption>
+        <figcaption>2. MIM-23B 기체 3D 프린팅</figcaption>
       </figure>
       <figure style="margin:0">
         <img src="../assets/pj/capstone-paint.jpg" alt="도색 작업" loading="lazy">
-        <figcaption>표면 정리 · 도색</figcaption>
+        <figcaption>3. 표면 정리 및 도색</figcaption>
       </figure>
       <figure style="margin:0">
-        <img src="../assets/pj/capstone-diorama.jpg" alt="완성 디오라마" loading="lazy">
-        <figcaption>완성 디오라마 — 발사대·지형 연출</figcaption>
+        <img src="../assets/pj/capstone-diorama-completed.jpg" alt="배경과 지형을 배치한 완성 디오라마" loading="lazy">
+        <figcaption>4. 완성 디오라마</figcaption>
       </figure>
     </div>
   </div>
@@ -246,7 +251,8 @@
     </div>
     <div class="card" style="margin-top:14px">
       <p>🏆 <b>제8회 전국 대학생 캡스톤 디자인 경진대회 우수상</b> (KAIROS, 2026) ·
-      <a href="../index.html#publications" style="color:var(--accent); font-weight:700; text-decoration:none;">Publications에서 보기 →</a></p>
+      <a href="../assets/pj/capstone-kairos-award.pdf" style="color:var(--accent); font-weight:700;">수상확인서 PDF 열기</a></p>
+      <object class="award-pdf" data="../assets/pj/capstone-kairos-award.pdf" type="application/pdf" aria-label="KAIROS 우수상 수상확인서"></object>
     </div>
   </div>
 </section>
