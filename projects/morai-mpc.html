@@ -45,6 +45,13 @@
   .note { background:var(--accent-soft); border-radius:12px; padding:14px 18px; font-size:.9rem; color:var(--ink); margin:24px 0 40px; }
   footer { text-align:center; color:var(--ink-soft); font-size:.8rem; padding:40px 0; }
   .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:10px 22px; border-radius:999px; font-weight:700; font-size:.9rem; margin-top:12px; }
+  #ksae-2026 { scroll-margin-top:64px; }
+  #ksae-2026 .meta { margin-bottom:8px; }
+  .presentation-material { margin-top:14px; padding:12px 16px; background:var(--surface); border:1px solid var(--line); border-radius:12px; }
+  .presentation-material summary { cursor:pointer; color:var(--accent); font-weight:700; }
+  .material-pages { margin-top:12px; }
+  .material-pages img { display:block; width:100%; height:auto; border:1px solid var(--line); }
+  .material-pages img + img { margin-top:12px; }
 </style>
 </head>
 <body>
@@ -156,6 +163,34 @@
 <div class="note">
   💡 소스 코드는 대회 진행 중 전략 보호를 위해 비공개이며, <b>2026년 본선 종료 후 GitHub에 공개 예정</b>입니다.
 </div>
+
+<section id="ksae-2026">
+  <h2>한국자동차공학회 추계학술대회 포스터 발표</h2>
+  <p class="meta"><time datetime="2026-11-20">2026년 11월 20일</time> · 포스터 발표</p>
+  <h3>자율주행 차량의 LTV-MPC 경로 추종 성능 검증과 Stanley-PID Fallback 중재 및 경로 추종 시스템 아키텍처 설계</h3>
+  <p>MORAI 시뮬레이터에서 LTV-MPC의 경로 추종 성능을 비교하고, MPC가 중단되면 Stanley-PID 예비 제어기로 전환하는 제어 중재 구조를 검증했습니다. 평가 구간에서 LTV-MPC는 Stanley-PID 기준과 비슷한 횡오차 RMS(약 0.16 m)를 유지하면서 통과 시간을 11.8% 줄였습니다. MPC를 18회 강제로 중단한 실험에서는 0.20~0.25초 안에 예비 제어기가 인계했고 차량 정지는 없었습니다.</p>
+  <details class="presentation-material">
+    <summary>포스터 발표 자료 보기</summary>
+    <div class="material-pages">
+      <img src="../assets/pj/morai-ksae-2026-poster.png" width="2215" height="3200" loading="lazy" alt="한국자동차공학회 포스터 발표 자료">
+    </div>
+  </details>
+  <details class="presentation-material">
+    <summary>포스터 논문 보기 (10쪽)</summary>
+    <div class="material-pages">
+      <img src="../assets/pj/morai-ksae-2026-paper-01.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 1쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-02.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 2쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-03.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 3쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-04.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 4쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-05.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 5쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-06.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 6쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-07.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 7쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-08.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 8쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-09.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 9쪽">
+      <img src="../assets/pj/morai-ksae-2026-paper-10.jpg" width="1019" height="1440" loading="lazy" alt="포스터 논문 10쪽">
+    </div>
+  </details>
+</section>
 
 </div>
 
